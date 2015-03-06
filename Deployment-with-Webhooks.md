@@ -152,3 +152,5 @@ if($test) {
 
 }
 ```
+GitLab: https://username:password@gitlab.com/username/repo.git
+BitBucket: https://username:password@bitbucket.org/username/repo.git
